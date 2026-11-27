@@ -1,8 +1,8 @@
 pandas
 numpy
+scipy
+scikit-learn
 matplotlib
 seaborn
-scipy
 nltk
-jupyterlab
-ipykernel
+spacy

@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 top10-approaches.md
 data/
+out/
+experiments.md
+report.md
