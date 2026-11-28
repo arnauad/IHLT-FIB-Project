@@ -6,3 +6,5 @@ matplotlib
 seaborn
 nltk
 spacy
+jupyter
+ipykernel
